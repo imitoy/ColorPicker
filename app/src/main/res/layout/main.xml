@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="top|center_horizontal"
+    android:orientation="vertical"
+    android:background="@color/back"
+    android:padding="30dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 颜色预览区 -->
+    <TextView
+        android:textSize="30sp"
+        android:gravity="center"
+        android:id="@+id/mainTextView"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:text="预览" />
+
+    <!-- ====== 红色通道 ====== -->
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+
+        <SeekBar
+            android:id="@+id/RedSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="255"
+            android:progress="255" />
+
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:onClick="r1"
+                style="?android:attr/buttonStyleSmall" />
+
+            <EditText
+                android:textColor="#ff0000"
+                android:id="@+id/mainEditText1"
+                android:background="@null"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="255"
+                android:inputType="number" />
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+"
+                android:onClick="r2"
+                style="?android:attr/buttonStyleSmall" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ====== 绿色通道 ====== -->
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+
+        <SeekBar
+            android:id="@+id/GreenSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="255"
+            android:progress="255" />
+
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:onClick="g1"
+                style="?android:attr/buttonStyleSmall" />
+
+            <EditText
+                android:textColor="#00ff00"
+                android:id="@+id/mainEditText2"
+                android:background="@null"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="255"
+                android:inputType="number" />
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+"
+                android:onClick="g2"
+                style="?android:attr/buttonStyleSmall" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ====== 蓝色通道 ====== -->
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+
+        <SeekBar
+            android:id="@+id/BlueSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="255"
+            android:progress="255" />
+
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:onClick="b1"
+                style="?android:attr/buttonStyleSmall" />
+
+            <EditText
+                android:textColor="#0000ff"
+                android:id="@+id/mainEditText3"
+                android:background="@null"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="255"
+                android:inputType="number" />
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+"
+                android:onClick="b2"
+                style="?android:attr/buttonStyleSmall" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ====== 复制按钮 ====== -->
+    <Button
+        android:textColor="#000000"
+        android:id="@+id/mainButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="复制#cFFFFFF"
+        android:onClick="buttonClick"
+        android:textAllCaps="false" />
+
+    <Button
+        android:textColor="#000000"
+        android:id="@+id/mainButton2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="复制#FFFFFF(十六进制代码)"
+        android:onClick="button2Click"
+        android:textAllCaps="false" />
+
+</LinearLayout>
